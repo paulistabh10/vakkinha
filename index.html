@@ -4,209 +4,231 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Campanha CPAP - Anderson Jose</title>
+    <script src="https://cdn.tailwindcss.com"></script>
     <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
         body {
-            font-family: Arial, sans-serif;
-            background-color: #f0f2f5;
-            color: #333;
-            line-height: 1.6;
-            margin: 0;
-            padding: 0;
-        }
-        .container {
-            max-width: 900px;
-            margin: 30px auto;
-            background-color: #fff;
-            padding: 30px;
-            border-radius: 10px;
-            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
-        }
-        h1, h2, h3 {
-            color: #2c3e50;
-        }
-        h1 {
-            text-align: center;
-            margin-bottom: 25px;
-        }
-        h2 {
-            margin-top: 30px;
-            border-bottom: 2px solid #2c3e50;
-            padding-bottom: 5px;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 15px;
-        }
-        th, td {
-            padding: 10px;
-            border: 1px solid #ccc;
-        }
-        th {
-            background-color: #ecf0f1;
-            text-align: left;
-        }
-        .highlight {
-            color: #e74c3c;
-            font-weight: bold;
-        }
-        .note {
-            background-color: #fdf2f2;
-            padding: 10px;
-            border-left: 4px solid #e74c3c;
-            margin: 15px 0;
-        }
-        .social-links {
-            text-align: center;
-            margin-top: 20px;
-        }
-        .social-links a {
-            margin: 0 10px;
-            text-decoration: none;
-            color: #fff;
-            padding: 10px 15px;
-            border-radius: 5px;
-            background-color: #3b5998; /* Facebook padrão */
-        }
-        .social-links a.instagram {
-            background-color: #E4405F; /* Instagram */
-        }
-        .donate-btn {
-            display: block;
-            width: 200px;
-            margin: 20px auto;
-            padding: 15px;
-            text-align: center;
-            background-color: #27ae60;
-            color: #fff;
-            font-weight: bold;
-            text-decoration: none;
-            border-radius: 8px;
-            font-size: 16px;
-        }
-        .campaign-description {
-            background-color: #eafaf1;
-            padding: 20px;
-            border-left: 6px solid #27ae60;
-            margin: 25px 0;
-            font-size: 1.1em;
-        }
-        .footer {
-            text-align: center;
-            margin-top: 30px;
-            font-size: 0.9em;
-            color: #777;
+            font-family: 'Inter', sans-serif;
         }
     </style>
 </head>
-<body>
-    <div class="container">
-        <h1>Campanha CPAP - Anderson Jose</h1>
+<body class="bg-slate-50 text-slate-700 leading-relaxed p-4">
 
-        <h2>📑 Dados do Paciente</h2>
-        <table>
-            <tr><th>Nome</th><td>Anderson Jose Aparecido de Oliveira</td></tr>
-            <tr><th>Idade</th><td>43 anos</td></tr>
-            <tr><th>Sexo</th><td>Masculino</td></tr>
-        </table>
+    <!-- Container Principal -->
+    <div class="container mx-auto max-w-3xl bg-white rounded-xl shadow-xl p-8 md:p-12 my-8">
 
-        <h2>🩺 Exame: Polissonografia</h2>
-        <table>
-            <tr><th>Data de realização</th><td>10/07/2024</td></tr>
-            <tr><th>Início</th><td>23:02:26</td></tr>
-            <tr><th>Término</th><td>05:25:08</td></tr>
-            <tr><th>Tempo total de registro (TTR)</th><td>382,7 min</td></tr>
-            <tr><th>Tempo total de sono (TTS)</th><td>319,7 min</td></tr>
-            <tr><th>Eficiência do sono</th><td>83,6%</td></tr>
-            <tr><th>Latência para início do sono</th><td>1,5 min</td></tr>
-            <tr><th>Latência para sono REM</th><td>269,5 min</td></tr>
-            <tr><th>Tempo acordado após adormecer</th><td>61 min</td></tr>
-            <tr><th>Número de despertares</th><td>163 (índice 30,6/hora)</td></tr>
-        </table>
+        <!-- Seção de Cabeçalho da Campanha -->
+        <header class="text-center mb-10">
+            <h1 class="text-3xl md:text-4xl font-bold text-sky-800 mb-2">Campanha CPAP - Anderson Jose</h1>
+            <p class="text-lg text-gray-500">Ajude-me a recuperar a saúde e a qualidade de vida!</p>
+            <div class="mt-6 flex justify-center">
+                 <img src="https://placehold.co/600x400/2c3e50/ecf0f1?text=A+ajuda+faz+a+diferen%C3%A7a" 
+                      class="rounded-lg shadow-md max-w-full h-auto"
+                      alt="Imagem de placeholder para a campanha.">
+            </div>
+        </header>
 
-        <h3>Estágios do Sono</h3>
-        <table>
-            <tr><th>N1</th><td>16,3%</td></tr>
-            <tr><th>N2</th><td>67,6%</td></tr>
-            <tr><th>N3 (sono profundo)</th><td>7,0% <span class="highlight">(baixo, ideal seria maior)</span></td></tr>
-            <tr><th>REM</th><td>9,1% <span class="highlight">(bem reduzido)</span></td></tr>
-        </table>
-
-        <h3>Apneias / Hipopneias / RERAs</h3>
-        <table>
-            <tr><th>Apneias obstrutivas</th><td>4 eventos</td></tr>
-            <tr><th>Hipopneias</th><td>10 eventos</td></tr>
-            <tr><th>Índice de distúrbio respiratório (IDR)</th><td>2,6/h</td></tr>
-            <tr><th>Índice de apneia-hipopneia (IAH)</th><td>1,3/h</td></tr>
-            <tr><th>RERAs</th><td>14 eventos</td></tr>
-        </table>
-        <div class="note">➡ Mostra apneias obstrutivas presentes, mesmo em número relativamente baixo, mas acompanhadas de muitos despertares e baixa qualidade de sono.</div>
-
-        <h3>Saturação de oxigênio (SpO₂)</h3>
-        <table>
-            <tr><th>Basal</th><td>95%</td></tr>
-            <tr><th>Média</th><td>93%</td></tr>
-            <tr><th>Mínima</th><td>89%</td></tr>
-            <tr><th>Tempo &lt; 90%</th><td>0,1%</td></tr>
-        </table>
-        <div class="note">➡ O oxigênio caiu até 89%, indicando dessaturações durante o sono.</div>
-
-        <h3>PLMS (movimentos periódicos de pernas)</h3>
-        <p>Não foram encontrados movimentos periódicos significativos.</p>
-
-        <h2>💊 Conclusão médica</h2>
-        <p>Exame realizado com <strong>ajuste de CPAP nasal</strong></p>
-        <ul>
-            <li>Pressão máxima atingida: <strong>9 cmH₂O</strong></li>
-            <li>Com CPAP houve:
-                <ul>
-                    <li>Correção dos eventos obstrutivos respiratórios</li>
-                    <li>Redução do sono REM</li>
-                    <li>Redução do sono profundo (N3)</li>
-                    <li>Muitos despertares</li>
-                    <li>Eficiência de sono reduzida</li>
-                </ul>
-            </li>
-        </ul>
-        <div class="note">➡ O CPAP foi indicado como tratamento para corrigir as apneias obstrutivas.</div>
-
-        <h2>📄 Solicitações médicas</h2>
-        <p>Existem várias guias de atendimento (Microsom, Respirox, Oto-Sonic), todas com a prescrição:</p>
-        <ul>
-            <li>Indicação de CPAP</li>
-            <li>Pressão: 9 cmH₂O</li>
-            <li>Adaptação de máscara nasal</li>
-        </ul>
-        <p>Assinado por <strong>Dr. Nelson Massami Sanematsu</strong> (CRM-SP 31569) e <strong>Dra. Thaís Sanematsu</strong> (CRM-SP 124399).</p>
-
-        <h2>📌 Observações para campanha</h2>
-        <ul>
-            <li>Foi diagnosticado com <strong>Apneia Obstrutiva do Sono</strong>.</li>
-            <li>Exames mostram <strong>quedas de oxigênio</strong> e <strong>muitos despertares</strong>.</li>
-            <li>O tratamento indicado é o <strong>CPAP</strong>, com <strong>pressão fixa de 9 cmH₂O</strong>.</li>
-            <li>Tenho todos os exames, laudos e relatórios para comprovar a necessidade.</li>
-            <li>Não tenho condições financeiras de comprar o equipamento.</li>
-            <li>Todo valor arrecadado será usado *exclusivamente para a compra do CPAP*, com total transparência (notas fiscais e comprovantes disponíveis).</li>
-        </ul>
-
-        <!-- Campanha / Vaquinha -->
-        <div class="campaign-description">
-            <strong>Amigos, cada contribuição faz diferença!</strong>  
-            Ajude-me a finalmente ter noites de sono de qualidade e respirar melhor. Muito obrigado por seu apoio!
+        <!-- Medidor de Progresso da Campanha -->
+        <div class="my-8">
+            <h2 class="text-xl font-semibold text-sky-800 mb-2">Progresso da Arrecadação</h2>
+            <div class="w-full bg-gray-200 rounded-full h-6 overflow-hidden shadow-inner">
+                <!-- Porcentagem de exemplo. Substitua '50%' pelo valor real. -->
+                <div class="bg-emerald-500 h-6 text-xs text-white flex items-center justify-center rounded-full" 
+                     style="width: 0%;">
+                    0%
+                </div>
+            </div>
+            <p class="mt-2 text-sm text-gray-500 text-center">R$ 0 de R$ 3.500 arrecadados</p>
         </div>
 
-        <!-- Botão de doação -->
-        <a href="#" class="donate-btn">Doar Agora</a>
+        <!-- Seção de Dados do Paciente -->
+        <section class="my-8">
+            <h2 class="text-2xl font-bold text-sky-800 mb-4 pb-2 border-b-2 border-sky-800">
+                <span class="mr-2">📑</span>Dados do Paciente
+            </h2>
+            <div class="bg-gray-50 rounded-lg p-4 shadow-sm">
+                <div class="grid grid-cols-2 gap-x-4 gap-y-2">
+                    <div class="font-semibold text-gray-600">Nome</div>
+                    <div>Anderson Jose Aparecido de Oliveira</div>
+                    <div class="font-semibold text-gray-600">Idade</div>
+                    <div>43 anos</div>
+                    <div class="font-semibold text-gray-600">Sexo</div>
+                    <div>Masculino</div>
+                </div>
+            </div>
+        </section>
 
-        <!-- Redes sociais -->
-        <div class="social-links">
-            <a href="https://www.facebook.com/seuusuario" target="_blank">Facebook</a>
-            <a href="https://www.instagram.com/seuusuario" target="_blank" class="instagram">Instagram</a>
+        <!-- Seção do Exame Médico -->
+        <section class="my-8">
+            <h2 class="text-2xl font-bold text-sky-800 mb-4 pb-2 border-b-2 border-sky-800">
+                <span class="mr-2">🩺</span>Exame: Polissonografia
+            </h2>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse rounded-lg shadow-sm">
+                    <thead>
+                        <tr>
+                            <th class="bg-sky-100 text-sky-800 p-4 border rounded-tl-lg">Parâmetro</th>
+                            <th class="bg-sky-100 text-sky-800 p-4 border rounded-tr-lg">Resultado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td class="p-4 border">Data de realização</td><td class="p-4 border">10/07/2024</td></tr>
+                        <tr><td class="p-4 border">Início</td><td class="p-4 border">23:02:26</td></tr>
+                        <tr><td class="p-4 border">Término</td><td class="p-4 border">05:25:08</td></tr>
+                        <tr><td class="p-4 border">Tempo total de registro (TTR)</td><td class="p-4 border">382,7 min</td></tr>
+                        <tr><td class="p-4 border">Tempo total de sono (TTS)</td><td class="p-4 border">319,7 min</td></tr>
+                        <tr><td class="p-4 border">Eficiência do sono</td><td class="p-4 border">83,6%</td></tr>
+                        <tr><td class="p-4 border">Latência para início do sono</td><td class="p-4 border">1,5 min</td></tr>
+                        <tr><td class="p-4 border">Latência para sono REM</td><td class="p-4 border">269,5 min</td></tr>
+                        <tr><td class="p-4 border">Tempo acordado após adormecer</td><td class="p-4 border">61 min</td></tr>
+                        <tr><td class="p-4 border">Número de despertares</td><td class="p-4 border">163 (índice 30,6/hora)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 class="text-xl font-bold text-sky-800 mt-8 mb-4">Estágios do Sono</h3>
+            <table class="w-full text-left border-collapse rounded-lg shadow-sm">
+                <thead>
+                    <tr>
+                        <th class="bg-sky-100 text-sky-800 p-4 border rounded-tl-lg">Estágio</th>
+                        <th class="bg-sky-100 text-sky-800 p-4 border rounded-tr-lg">Porcentagem</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td class="p-4 border">N1</td><td class="p-4 border">16,3%</td></tr>
+                    <tr><td class="p-4 border">N2</td><td class="p-4 border">67,6%</td></tr>
+                    <tr><td class="p-4 border">N3 (sono profundo)</td><td class="p-4 border">7,0% <span class="text-red-500 font-bold">(baixo, ideal seria maior)</span></td></tr>
+                    <tr><td class="p-4 border">REM</td><td class="p-4 border">9,1% <span class="text-red-500 font-bold">(bem reduzido)</span></td></tr>
+                </tbody>
+            </table>
+            
+            <h3 class="text-xl font-bold text-sky-800 mt-8 mb-4">Apneias / Hipopneias / RERAs</h3>
+            <table class="w-full text-left border-collapse rounded-lg shadow-sm">
+                <thead>
+                    <tr>
+                        <th class="bg-sky-100 text-sky-800 p-4 border rounded-tl-lg">Evento</th>
+                        <th class="bg-sky-100 text-sky-800 p-4 border rounded-tr-lg">Contagem</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td class="p-4 border">Apneias obstrutivas</td><td class="p-4 border">4 eventos</td></tr>
+                    <tr><td class="p-4 border">Hipopneias</td><td class="p-4 border">10 eventos</td></tr>
+                    <tr><td class="p-4 border">Índice de distúrbio respiratório (IDR)</td><td class="p-4 border">2,6/h</td></tr>
+                    <tr><td class="p-4 border">Índice de apneia-hipopneia (IAH)</td><td class="p-4 border">1,3/h</td></tr>
+                    <tr><td class="p-4 border">RERAs</td><td class="p-4 border">14 eventos</td></tr>
+                </tbody>
+            </table>
+            <div class="bg-rose-50 border-l-4 border-red-500 text-red-700 p-4 mt-6 rounded-md">
+                <span class="font-bold">➡</span> Mostra apneias obstrutivas presentes, mesmo em número relativamente baixo, mas acompanhadas de muitos despertares e baixa qualidade de sono.
+            </div>
+
+            <h3 class="text-xl font-bold text-sky-800 mt-8 mb-4">Saturação de oxigênio (SpO₂)</h3>
+            <table class="w-full text-left border-collapse rounded-lg shadow-sm">
+                <thead>
+                    <tr>
+                        <th class="bg-sky-100 text-sky-800 p-4 border rounded-tl-lg">Nível</th>
+                        <th class="bg-sky-100 text-sky-800 p-4 border rounded-tr-lg">Valor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td class="p-4 border">Basal</td><td class="p-4 border">95%</td></tr>
+                    <tr><td class="p-4 border">Média</td><td class="p-4 border">93%</td></tr>
+                    <tr><td class="p-4 border">Mínima</td><td class="p-4 border">89%</td></tr>
+                    <tr><td class="p-4 border">Tempo < 90%</td><td class="p-4 border">0,1%</td></tr>
+                </tbody>
+            </table>
+            <div class="bg-rose-50 border-l-4 border-red-500 text-red-700 p-4 mt-6 rounded-md">
+                <span class="font-bold">➡</span> O oxigênio caiu até 89%, indicando dessaturações durante o sono.
+            </div>
+
+            <h3 class="text-xl font-bold text-sky-800 mt-8 mb-4">PLMS (movimentos periódicos de pernas)</h3>
+            <p>Não foram encontrados movimentos periódicos significativos.</p>
+        </section>
+
+        <!-- Seção de Conclusão Médica -->
+        <section class="my-8">
+            <h2 class="text-2xl font-bold text-sky-800 mb-4 pb-2 border-b-2 border-sky-800">
+                <span class="mr-2">💊</span>Conclusão médica
+            </h2>
+            <p class="font-bold">Exame realizado com ajuste de CPAP nasal</p>
+            <ul class="list-disc list-inside mt-2 space-y-1">
+                <li>Pressão máxima atingida: <span class="font-bold">9 cmH₂O</span></li>
+                <li>Com CPAP houve:
+                    <ul class="list-disc list-inside ml-6 space-y-1 mt-1">
+                        <li>Correção dos eventos obstrutivos respiratórios</li>
+                        <li>Redução do sono REM</li>
+                        <li>Redução do sono profundo (N3)</li>
+                        <li>Muitos despertares</li>
+                        <li>Eficiência de sono reduzida</li>
+                    </ul>
+                </li>
+            </ul>
+            <div class="bg-rose-50 border-l-4 border-red-500 text-red-700 p-4 mt-6 rounded-md">
+                <span class="font-bold">➡</span> O CPAP foi indicado como tratamento para corrigir as apneias obstrutivas.
+            </div>
+        </section>
+
+        <!-- Seção de Solicitações Médicas -->
+        <section class="my-8">
+            <h2 class="text-2xl font-bold text-sky-800 mb-4 pb-2 border-b-2 border-sky-800">
+                <span class="mr-2">📄</span>Solicitações médicas
+            </h2>
+            <p>Existem várias guias de atendimento (Microsom, Respirox, Oto-Sonic), todas com a prescrição:</p>
+            <ul class="list-disc list-inside mt-2 space-y-1">
+                <li>Indicação de CPAP</li>
+                <li>Pressão: 9 cmH₂O</li>
+                <li>Adaptação de máscara nasal</li>
+            </ul>
+            <p class="mt-4">Assinado por <span class="font-bold">Dr. Nelson Massami Sanematsu</span> (CRM-SP 31569) e <span class="font-bold">Dra. Thaís Sanematsu</span> (CRM-SP 124399).</p>
+        </section>
+
+        <!-- Observações e Chamada para Ação -->
+        <section class="my-8 bg-emerald-50 rounded-lg p-6 border-l-4 border-emerald-500 shadow-md">
+            <h2 class="text-2xl font-bold text-emerald-800 mb-4">📌 Observações para campanha</h2>
+            <ul class="list-disc list-inside space-y-2">
+                <li>Foi diagnosticado com <span class="font-bold">Apneia Obstrutiva do Sono</span>.</li>
+                <li>Exames mostram <span class="font-bold">quedas de oxigênio</span> e <span class="font-bold">muitos despertares</span>.</li>
+                <li>O tratamento indicado é o <span class="font-bold">CPAP</span>, com <span class="font-bold">pressão fixa de 9 cmH₂O</span>.</li>
+                <li>Tenho todos os exames, laudos e relatórios para comprovar a necessidade.</li>
+                <li>Não tenho condições financeiras de comprar o equipamento.</li>
+                <li>Todo valor arrecadado será usado *exclusivamente para a compra do CPAP*, com total transparência (notas fiscais e comprovantes disponíveis).</li>
+            </ul>
+            
+            <div class="campaign-description text-center mt-8 text-lg font-semibold text-emerald-700">
+                Amigos, cada contribuição faz diferença! Ajude-me a finalmente ter noites de sono de qualidade e respirar melhor. Muito obrigado por seu apoio!
+            </div>
+
+            <!-- Botão de doação -->
+            <!-- SUBSTITUA O '#' PELO LINK REAL DA CAMPANHA DE DOAÇÃO -->
+            <a href="https://www.vakinha.com.br/5737009" target="_blank" class="mt-6 inline-block w-full text-center px-8 py-4 bg-emerald-600 text-white font-bold text-lg rounded-lg shadow-lg hover:bg-emerald-700 transition-colors duration-200">
+                Doar Agora
+            </a>
+        </section>
+
+        <!-- Redes sociais e Rodapé -->
+        <div class="text-center mt-8">
+            <h3 class="text-lg font-semibold text-sky-800 mb-4">Compartilhe e Ajude a Campanha!</h3>
+            <div class="social-links flex justify-center space-x-4">
+                <!-- SUBSTITUA 'seuusuario' E OS LINKS PELOS SEUS REAIS -->
+                <a href="https://www.facebook.com/seuusuario" target="_blank" class="bg-blue-600 text-white p-3 rounded-full hover:bg-blue-700 transition-colors duration-200">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 .6-2.5.35-.35 1.5-.5 2.5-.5H20V2h-3.5C12.55 2 11 3.55 11 6v2.5H8.5v4H11V22h4z"/></svg>
+                </a>
+                <a href="https://www.instagram.com/seuusuario" target="_blank" class="bg-pink-600 text-white p-3 rounded-full hover:bg-pink-700 transition-colors duration-200">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c-2.71 0-5.17.65-7.38 2.06A10.86 10.86 0 002.5 7.55c-1.4 2.21-2.06 4.67-2.06 7.38s.65 5.17 2.06 7.38c1.4 2.21 3.86 3.32 7.38 3.32s5.17-1.11 7.38-3.32c2.21-1.4 3.32-3.86 3.32-7.38s-1.11-5.17-3.32-7.38c-1.4-2.21-3.86-3.32-7.38-3.32zm-1.8 14.8c-.8.8-1.5 1.3-2.1 1.7-.6.4-1.2.6-1.8.6h-.2c-1.3 0-2.3-1-2.3-2.3v-.2c0-.6.2-1.2.6-1.8.4-.6 1-.9 1.7-1.7l1.3-1.3c.7-.7 1.3-1.3 1.8-1.6.5-.3.9-.5 1.3-.5.4 0 .7.1.9.3.2.2.3.5.3.9 0 .4-.1.7-.3.9-.2.2-.4.4-.8.8l-1.2 1.2c-.4.4-.7.8-1 1.3-.3.5-.5 1-.6 1.6zM12 21.6c-5.3 0-9.6-4.3-9.6-9.6S6.7 2.4 12 2.4s9.6 4.3 9.6 9.6-4.3 9.6-9.6 9.6zm4.8-13.2c.4-.4.8-.8 1.2-1.2.4-.4.8-.7 1.2-.9.4-.2.8-.3 1.2-.3s.8.1 1.2.3c.4.2.8.4 1.2.9.4.4.8.8 1.2 1.2.4.4.7.9.9 1.4s.3 1 .3 1.6-.1 1.2-.3 1.7c-.2.5-.5.9-.9 1.4-.4.4-.8.8-1.2 1.2s-.8.7-1.2.9c-.4.2-.8.3-1.2.3s-.8-.1-1.2-.3c-.4-.2-.8-.4-1.2-.9l-1.2-1.2c-.4-.4-.7-.8-.9-1.2-.2-.4-.3-.8-.3-1.2 0-.4.1-.8.3-1.2s.5-.7.9-1.2z"/></svg>
+                </a>
+                <a href="https://wa.me/5531985854150" target="_blank" class="bg-green-600 text-white p-3 rounded-full hover:bg-green-700 transition-colors duration-200">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12.04 2C7.03 2 3 6.03 3 11.04a9.96 9.96 0 001.5 5.25L3.08 21.02l4.97-1.31a10 10 0 005.99 2.03h.01c5.01 0 9.04-4.03 9.04-9.04S17.05 2 12.04 2zM12.04 20.37c-2.73 0-5.12-1.3-6.6-3.26l-.47-.76-4.96 1.31 1.34-4.88-.3-.48a8.55 8.55 0 01-1.3-4.57c0-4.48 3.65-8.13 8.13-8.13s8.13 3.65 8.13 8.13c0 4.49-3.64 8.14-8.13 8.14zm4.5-5.5a.6.6 0 01-.8-.32c-.44-.88-2.67-1.32-3.08-1.4a.36.36 0 00-.2-.05.4.4 0 00-.31.18c-.14.24-.55.85-.7.98-.15.13-.3.19-.5.1-.2-.1-.85-.31-1.63-1-.62-.57-1.02-1.28-1.14-1.48-.12-.2-.01-.3.09-.43.09-.13.2-.33.3-.49s.18-.32.26-.49a.4.4 0 00-.06-.3c-.07-.12-.66-1.58-.91-2.16-.24-.55-.49-.46-.7-.47h-.63a.85.85 0 00-.6.28c-.24.3-.9 1.1-.9 2.65s.92 3.1 1.04 3.23c.12.13 1.84 2.8 4.45 3.93 2.6.9 3.1 1.05 3.9.98.8-.07 1.83-.75 2.05-1.45.22-.7.22-.9.15-1.03-.06-.13-.23-.2-.48-.32z"/>
+                    </svg>
+                </a>
+            </div>
+            <div class="footer text-center mt-6 text-sm text-gray-500">
+                Página criada para divulgação e justificativa de necessidade de CPAP. Transparência total.
+            </div>
         </div>
 
-        <div class="footer">
-            Página criada para divulgação e justificativa de necessidade de CPAP. Transparência total.
-        </div>
     </div>
+
 </body>
 </html>
